@@ -3,13 +3,13 @@
 # 👋 Welcome to the Repository **UI_Flutter** 🎉  
 ✨ A **playground of Flutter & Dart experiments** — where creativity meets clean UI!  
 
-💡 Built with passion by **bnpranavika**, this repo showcases **small but powerful snippets of Flutter magic**.  
+💡 Built with passion by **santhosh**, this repo showcases **small but powerful snippets of Flutter magic**.  
 
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="70" />  
 
 ---
 
-✨ Here you’ll find some cool Dart & Flutter programs crafted by **bnpranavika** ✨  
+✨ Here you’ll find some cool Dart & Flutter programs crafted by **santhosh** ✨  
 
 <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="120" />  
 
@@ -79,5 +79,5 @@ Think of this as your **handy cookbook of Flutter widgets** 👩‍💻👨‍�
 ---
 
 ## 🔗 Connect with me  
-[![GitHub](https://img.shields.io/badge/GitHub-bnpranavika-black?logo=github&style=for-the-badge)](https://github.com/bnpranavika)  
+[![GitHub](https://img.shields.io/badge/GitHub-santhosh-black?logo=github&style=for-the-badge)](https://github.com/bnpranavika)  
 
